@@ -18,7 +18,7 @@ Nel sistema installato un controllo giornaliero cerca nuovi aggiornamenti e te l
 
 ## Passare a una nuova versione di Maginat
 
-Da una versione alla successiva (per esempio 0.1.3 → 0.1.4) si passa da **Aggiorna Maginat**, senza nuova ISO né reinstallazione. Maginat arriva come pacchetto firmato, come gli altri aggiornamenti.
+Quando una nuova versione viene pubblicata come aggiornamento, si passa da **Aggiorna Maginat** senza nuova ISO né reinstallazione. Maginat arriva come pacchetto firmato, come gli altri aggiornamenti. La 0.1.4 non è distribuita così: per averla scarica la nuova ISO.
 
 - Le impostazioni di sistema che hai **modificato** restano tue: la versione nuova del file si salva accanto, con il nome `FILE.nuovo-VERSIONE` (per esempio `/etc/chrony.conf.nuovo-0.1.4`), così puoi confrontarla. I file che non hai toccato si aggiornano.
 - La tua cartella personale, i dischi, il nome del computer, la tastiera e il fuso orario non vengono toccati. Le impostazioni già salvate nella tua cartella (pannello, sfondo) non cambiano.

@@ -6,7 +6,7 @@ Apri una segnalazione nelle [Issues](https://github.com/Aleps31/Maginat/issues),
 
 ## Cosa scrivere
 
-- versione di Maginat (per esempio 0.1.3) e se usi la sessione live o il sistema installato;
+- versione di Maginat (per esempio 0.1.4) e se usi la sessione live o il sistema installato;
 - modello del computer;
 - BIOS o UEFI, Secure Boot attivo o no;
 - cosa volevi fare, cosa è successo e cosa ti aspettavi;

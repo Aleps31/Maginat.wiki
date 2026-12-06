@@ -30,10 +30,10 @@ Con Aggiorna Maginat: vedi [Aggiornamenti](IT-Aggiornamenti).
 Sì: la modalità *Chiavetta portatile* installa su USB un sistema che parte su qualsiasi PC (BIOS e UEFI).
 
 **Quanta RAM usa?**
-A riposo circa 270 MB in una macchina virtuale e circa 600 MB su un portatile reale (sessione live).
+A riposo meno di 600 MB su un portatile reale (sessione live).
 
 **Funziona con NVIDIA, Wi-Fi Broadcom wl o lettori di impronte?**
-Non ancora: previsti per la 0.1.4.
+Wi-Fi Broadcom wl e lettori di impronte: sì, sono inclusi ma **spenti di default** (vedi [Hardware](IT-Hardware-e-stampa)). NVIDIA: per ora solo il driver libero nouveau; quello proprietario è previsto in una versione futura.
 
 **Dove sono i sorgenti?**
 Vedi [Sorgenti e licenze](IT-Sorgenti-e-licenze).

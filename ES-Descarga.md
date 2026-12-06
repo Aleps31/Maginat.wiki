@@ -19,18 +19,20 @@ En la página de [Releases](https://github.com/Aleps31/Maginat/releases) descarg
 
 | Archivo | Para qué sirve |
 |---|---|
-| `maginat-0.1.3.iso` | sesión en vivo e instalador (unos 1,4 GB) |
+| `maginat-0.1.4.iso` | sesión en vivo e instalador (unos 1,64 GB) |
 | `SHA256SUMS` | sumas de verificación para comprobar la ISO |
-| `maginat-0.1.3-sources.tar` | fuentes de los paquetes nuevos o cambiados y configuración del kernel |
-| `maginat-sviluppo-0.1.3.tar.xz` | herramientas de desarrollo, que descarga la Tienda: no hace falta bajarlo a mano y no se debe renombrar |
+| `maginat-0.1.4-sources.tar` | fuentes de los paquetes nuevos o cambiados y configuración del kernel |
+| `maginat-sviluppo-0.1.4.tar.xz` | herramientas de desarrollo, que descarga la Tienda: no hace falta bajarlo a mano y no se debe renombrar |
 
 ## Verificar la ISO
 
-Pon `maginat-0.1.3.iso` y `SHA256SUMS` en la misma carpeta y ejecuta:
+Pon `maginat-0.1.4.iso` y `SHA256SUMS` en la misma carpeta y ejecuta:
 
 ```
 sha256sum -c SHA256SUMS
 ```
+
+El SHA-256 de la ISO 0.1.4 es `e255892be352e74fd0cdebd65c6e1ff206c6a789b81ccf21cbcd1369f96ccb33`.
 
 Debe mostrar `OK`. Si muestra `FALLÓ` (o `FAILED`), descarga el archivo de nuevo.
 
@@ -38,7 +40,7 @@ Debe mostrar `OK`. Si muestra `FALLÓ` (o `FAILED`), descarga el archivo de nuev
 
 Hace falta una herramienta que grabe la ISO tal cual (no que solo copie el archivo):
 
-- Linux: `sudo dd if=maginat-0.1.3.iso of=/dev/sdX bs=4M status=progress conv=fsync` (sustituye `sdX` por tu memoria, comprobándolo con `lsblk`: elegir mal el disco borra sus datos)
+- Linux: `sudo dd if=maginat-0.1.4.iso of=/dev/sdX bs=4M status=progress conv=fsync` (sustituye `sdX` por tu memoria, comprobándolo con `lsblk`: elegir mal el disco borra sus datos)
 - Windows y macOS: balenaEtcher; con Rufus elige el modo **Imagen DD**
 
 La memoria USB se borra.
@@ -49,7 +51,7 @@ Arranca desde la memoria (normalmente F12, F10, Esc o F2 al encender, según el 
 
 Menú de arranque:
 
-1. **Maginat 0.1.3**: arranque normal
+1. **Maginat 0.1.4**: arranque normal
 2. **Con persistencia**: conserva tus archivos en la memoria (`sudo maginat-persistenza`)
 3. **Gráficos seguros**: para pantallas que se quedan negras
 4. **Compatibilidad**: opciones extra para hardware antiguo o particular

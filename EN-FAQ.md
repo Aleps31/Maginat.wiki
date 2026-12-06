@@ -30,10 +30,10 @@ With Aggiorna Maginat: see [Updates](EN-Updates).
 Yes: the *Portable USB* mode installs a system on USB that boots on any PC (BIOS and UEFI).
 
 **How much RAM does it use?**
-At idle about 270 MB in a virtual machine and about 600 MB on a real laptop (live session).
+At idle under 600 MB on a real laptop (live session).
 
 **Does it work with NVIDIA, Broadcom wl Wi-Fi or fingerprint readers?**
-Not yet: planned for 0.1.4.
+Broadcom wl Wi-Fi and fingerprint readers: yes, both are included but **off by default** (see [Hardware](EN-Hardware-and-printing)). NVIDIA: only the free nouveau driver for now; the proprietary driver is planned for a future version.
 
 **Where are the sources?**
 See [Sources and licenses](EN-Sources-and-licenses).

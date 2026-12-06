@@ -8,8 +8,8 @@ Il codice originale di Maginat è sotto **GPL-2.0** (vedi `LICENSE` nel reposito
 
 ## Codice sorgente
 
-- Gli script di costruzione e la configurazione sono nel [repository](https://github.com/Aleps31/Maginat), nelle cartelle `build/`, `system/` e in quelle di ogni versione (`0.1.1/`, `0.1.2/`, `0.1.3/`: script in `build/`, file in `overlay/`).
-- Gli archivi dei sorgenti sono allegati a ogni release: i sorgenti di base nella release 0.1, i pacchetti più recenti in quelle successive. Per la 0.1.3 è `maginat-0.1.3-sources.tar` (include la configurazione del kernel).
+- Gli script di costruzione e la configurazione sono nel [repository](https://github.com/Aleps31/Maginat), nelle cartelle `build/`, `system/` e in quelle di ogni versione (`0.1.1/`, `0.1.2/`, `0.1.3/`, `0.1.4/`: script in `build/`, file in `overlay/`).
+- Gli archivi dei sorgenti sono allegati a ogni release: i sorgenti di base nella release 0.1, i pacchetti più recenti in quelle successive. Per la 0.1.4 è `maginat-0.1.4-sources.tar` (include la configurazione del kernel).
 - Nel sistema, `SOURCE-CODE.txt` spiega dove trovare i sorgenti di ogni pacchetto.
 - I binari ufficiali (per esempio Mullvad Browser, LibreOffice, Tutanota) provengono dai progetti originali.
 

@@ -6,7 +6,7 @@ Open an issue in [Issues](https://github.com/Aleps31/Maginat/issues), or write i
 
 ## What to write
 
-- Maginat version (for example 0.1.3) and whether you use the live session or the installed system;
+- Maginat version (for example 0.1.4) and whether you use the live session or the installed system;
 - computer model;
 - BIOS or UEFI, Secure Boot on or off;
 - what you wanted to do, what happened and what you expected;

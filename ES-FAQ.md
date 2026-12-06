@@ -30,10 +30,10 @@ Con Aggiorna Maginat: véase [Actualizaciones](ES-Actualizaciones).
 Sí: el modo *USB portátil* instala en USB un sistema que arranca en cualquier PC (BIOS y UEFI).
 
 **¿Cuánta RAM usa?**
-En reposo, unos 270 MB en una máquina virtual y unos 600 MB en un portátil real (sesión en vivo).
+En reposo, menos de 600 MB en un portátil real (sesión en vivo).
 
 **¿Funciona con NVIDIA, Wi-Fi Broadcom wl o lectores de huellas?**
-Todavía no: previsto para la 0.1.4.
+Wi-Fi Broadcom wl y lectores de huellas: sí, ambos están incluidos pero **desactivados por defecto** (véase [Hardware](ES-Hardware-e-impresion)). NVIDIA: por ahora solo el controlador libre nouveau; el propietario está previsto para una versión futura.
 
 **¿Dónde están las fuentes?**
 Véase [Código fuente y licencias](ES-Codigo-fuente-y-licencias).

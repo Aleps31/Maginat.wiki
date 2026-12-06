@@ -18,7 +18,7 @@ On the installed system a daily check looks for new updates and tells you with a
 
 ## Moving to a new Maginat version
 
-Going from one version to the next (for example 0.1.3 → 0.1.4) is done from **Aggiorna Maginat**, with no new ISO and no reinstall. Maginat arrives as a signed package, like the other updates.
+When a new version is published as an update, you move to it from **Aggiorna Maginat**, with no new ISO and no reinstall. Maginat arrives as a signed package, like the other updates. 0.1.4 is not distributed this way: to get it, download the new ISO.
 
 - System settings you **changed** stay yours: the new version of the file is saved next to it as `FILE.nuovo-VERSION` (for example `/etc/chrony.conf.nuovo-0.1.4`), so you can compare. Files you did not touch are updated.
 - Your home folder, disks, computer name, keyboard and time zone are not touched. Settings already saved in your home folder (panel, wallpaper) do not change.
